@@ -1,0 +1,39 @@
+/* Custom styles for Bootstrap Project */
+body {
+	font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+	background-color: #f8f9fa;
+}
+
+.gallery-img {
+	height: 220px;
+	object-fit: cover;
+}
+
+.card {
+	transition: transform .18s ease, box-shadow .18s ease;
+}
+.card:hover {
+	transform: translateY(-6px);
+	box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+header.bg-light {
+	background-image: linear-gradient(90deg, rgba(13,110,253,0.06), rgba(13,110,253,0.02));
+}
+
+@media (max-width: 576px) {
+	.gallery-img { height: 160px; }
+}
+
+/* Full-height flow styles */
+.flow-container { scroll-snap-type: y mandatory; overflow-y: auto; height: calc(100vh - 56px); }
+.flow-section { height: 100vh; min-height: 560px; background-size: cover; background-position: center; scroll-snap-align: start; position: relative; }
+.flow-section .overlay { background: rgba(0,0,0,0.45); height: 100%; }
+.flow-section .container { transform: translateY(-10%); }
+
+/* Ensure body and html fill the viewport */
+html, body { height: 100%; }
+body { margin: 0; }
+
+/* Navbar spacing adjustment for flow container height */
+nav.navbar { position: sticky; top: 0; z-index: 10; }

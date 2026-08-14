@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap Project</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#"><img src="images/Bootstrap Images/bootstrap1.png" alt="Bootstrap Logo" width="100%" height="100%"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="bg-light py-5">
+        <div class="container text-center">
+            <h1 class="display-5">Welcome to the Bootstrap Gallery</h1>
+            <p class="lead">A simple responsive webpage.</p>
+            <a href="#gallery" class="btn btn-primary btn-lg">View Gallery</a>
+        </div>
+    </header>
+
+    <section id="gallery" class="py-3">
+        <div class="container">
+            <h2 class="mb-4 text-center">Gallery</h2>
+            <div class="row g-3">
+                <div class="col-sm-6 col-md-4">
+                    <div class="card">
+                        <img src="images/Bootstrap%20Images/boot1.png" class="card-img-top gallery-img" alt="Boot 1">
+                        <div class="card-body">
+                            <!-- <p class="card-text">Boot 1</p> -->
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-6 col-md-4">
+                    <div class="card">
+                        <img src="images/Bootstrap%20Images/boot2.png" class="card-img-top gallery-img" alt="Boot 2">
+                        <div class="card-body">
+                            <!-- <p class="card-text">Boot 2</p> -->
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-6 col-md-4">
+                    <div class="card">
+                        <img src="images/Bootstrap%20Images/boot3.png" class="card-img-top gallery-img" alt="Boot 3">
+                        <div class="card-body">
+                            <!-- <p class="card-text">Boot 3</p> -->
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-sm-6 col-md-4">
+                    <div class="card">
+                        <img src="images/Bootstrap%20Images/boot4.png" class="card-img-top gallery-img" alt="Boot 4">
+                        <div class="card-body">
+                            <!-- <p class="card-text">Boot 4</p> -->
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-6 col-md-4">
+                    <div class="card">
+                        <img src="images/Bootstrap%20Images/boot5.png" class="card-img-top gallery-img" alt="Boot 5">
+                        <div class="card-body">
+                            <!-- <p class="card-text">Boot 5</p> -->
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-6 col-md-4">
+                    <div class="card">
+                        <img src="images/Bootstrap%20Images/boot6.png" class="card-img-top gallery-img" alt="Boot 6">
+                        <div class="card-body">
+                            <!-- <p class="card-text">Boot 6</p> -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-5 bg-white">
+        <div class="container">
+            <h2 class="mb-3">About</h2>
+            <p>This page was built using Bootstrap and the images included in the project folder.</p>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white py-4">
+        <div class="container text-center">
+            <p class="mb-0">&copy; 2026 Bootstrap Project</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
